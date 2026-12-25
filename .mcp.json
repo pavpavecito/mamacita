@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "mamacita": {
+      "command": "python",
+      "args": ["-m", "mamacita.mcp_server"],
+      "env": {}
+    }
+  }
+}

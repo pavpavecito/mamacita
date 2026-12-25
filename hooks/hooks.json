@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -c \"from pathlib import Path; from mamacita.tokens import count_tokens; p = Path('CLAUDE.md'); t = count_tokens(p.read_text(encoding='utf-8')) if p.exists() else 0; print(f'[mamacita] Warning: CLAUDE.md is {t} tokens (>1500). Run /mamacita:lint or /mamacita:split.') if t > 1500 else None\""
+          }
+        ]
+      }
+    ]
+  }
+}

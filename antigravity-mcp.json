@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mamacita": {
+      "command": "python",
+      "args": ["-m", "mamacita.mcp_server"],
+      "env": {
+        "MAMACITA_CONFIG": "/path/to/mamacita/config.yaml"
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "mamacita",
+  "version": "0.1.0",
+  "description": "Pre-flight token optimizer (CLAUDE.md linter & skill splitter) and plan-first multi-model router.",
+  "license": "MIT"
+}
